@@ -1,4 +1,4 @@
-package twopatterns;
+package twopointerpatterns;
 
 /**
  * LC 283 Move all zeros in an array to the end in place whie
@@ -15,7 +15,7 @@ public class MoveZeros {
             if(nums[read] != 0) {
                 int temp = nums[write];
                 nums[write] = nums[read];
-                read = temp;
+                nums[read] = temp;
                 write++;
             }
         }
