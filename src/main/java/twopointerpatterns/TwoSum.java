@@ -1,4 +1,4 @@
-package twopatterns;
+package twopointerpatterns;
 
 /**
  * Given a 1-indexed sorted array and a target, return the indices of the two elements that sum to the target.

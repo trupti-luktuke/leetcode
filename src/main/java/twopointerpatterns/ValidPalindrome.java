@@ -1,4 +1,4 @@
-package twopatterns;
+package twopointerpatterns;
 
 /**
  * Given a string, decide wether it reads the same forwards and backwards

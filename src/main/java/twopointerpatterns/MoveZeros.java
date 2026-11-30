@@ -1,4 +1,4 @@
-package twopatterns;
+package twopointerpatterns;
 
 /**
  * LC 283 Move all zeros in an array to the end in place whie

@@ -1,4 +1,4 @@
-package twopatterns;
+package twopointerpatterns;
 
 /**
  * LC 26 - remove duplicates from a sorted array in place

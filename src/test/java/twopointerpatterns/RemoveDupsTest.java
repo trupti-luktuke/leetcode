@@ -1,4 +1,4 @@
-package twopatterns;
+package twopointerpatterns;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
